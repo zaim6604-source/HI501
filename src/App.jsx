@@ -11,7 +11,7 @@ import Testimonials from './components/Testimonials';
 import Gallery from './components/Gallery';
 import CTABand from './components/CTABand';
 import Contact from './components/Contact';
-import FAQ from './components/FAQ';
+import FAQ from './components/Faq';
 import Footer from './components/Footer';
 import QuickApply from './components/QuickApply';
 
